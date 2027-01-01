@@ -1,0 +1,196 @@
+Date,Month,Quarter,Year,AccountCategory,AccountSubCategory,AccountName,AccountType,BalanceUSD,Currency,Entity
+2024-01-31,January 2024,Q1,2024,Asset,Current Assets,Cash and Cash Equivalents,Debit,450000,USD,Head Office
+2024-01-31,January 2024,Q1,2024,Asset,Current Assets,Accounts Receivable,Debit,320000,USD,Head Office
+2024-01-31,January 2024,Q1,2024,Asset,Current Assets,Inventory,Debit,85000,USD,Head Office
+2024-01-31,January 2024,Q1,2024,Asset,Current Assets,Prepaid Expenses,Debit,15000,USD,Head Office
+2024-01-31,January 2024,Q1,2024,Asset,Non-Current Assets,Property Plant Equipment,Debit,500000,USD,Head Office
+2024-01-31,January 2024,Q1,2024,Asset,Non-Current Assets,Accumulated Depreciation,Credit,120000,USD,Head Office
+2024-01-31,January 2024,Q1,2024,Asset,Non-Current Assets,Intangible Assets,Debit,200000,USD,Head Office
+2024-01-31,January 2024,Q1,2024,Liability,Current Liabilities,Accounts Payable,Credit,180000,USD,Head Office
+2024-01-31,January 2024,Q1,2024,Liability,Current Liabilities,Short-Term Debt,Credit,100000,USD,Head Office
+2024-01-31,January 2024,Q1,2024,Liability,Current Liabilities,Accrued Expenses,Credit,45000,USD,Head Office
+2024-01-31,January 2024,Q1,2024,Liability,Non-Current Liabilities,Long-Term Debt,Credit,300000,USD,Head Office
+2024-01-31,January 2024,Q1,2024,Equity,Equity,Common Stock,Credit,500000,USD,Head Office
+2024-01-31,January 2024,Q1,2024,Equity,Equity,Retained Earnings,Credit,425000,USD,Head Office
+2024-02-29,February 2024,Q1,2024,Asset,Current Assets,Cash and Cash Equivalents,Debit,480000,USD,Head Office
+2024-02-29,February 2024,Q1,2024,Asset,Current Assets,Accounts Receivable,Debit,340000,USD,Head Office
+2024-02-29,February 2024,Q1,2024,Asset,Current Assets,Inventory,Debit,87000,USD,Head Office
+2024-02-29,February 2024,Q1,2024,Asset,Current Assets,Prepaid Expenses,Debit,14000,USD,Head Office
+2024-02-29,February 2024,Q1,2024,Asset,Non-Current Assets,Property Plant Equipment,Debit,500000,USD,Head Office
+2024-02-29,February 2024,Q1,2024,Asset,Non-Current Assets,Accumulated Depreciation,Credit,125000,USD,Head Office
+2024-02-29,February 2024,Q1,2024,Asset,Non-Current Assets,Intangible Assets,Debit,200000,USD,Head Office
+2024-02-29,February 2024,Q1,2024,Liability,Current Liabilities,Accounts Payable,Credit,185000,USD,Head Office
+2024-02-29,February 2024,Q1,2024,Liability,Current Liabilities,Short-Term Debt,Credit,95000,USD,Head Office
+2024-02-29,February 2024,Q1,2024,Liability,Current Liabilities,Accrued Expenses,Credit,47000,USD,Head Office
+2024-02-29,February 2024,Q1,2024,Liability,Non-Current Liabilities,Long-Term Debt,Credit,295000,USD,Head Office
+2024-02-29,February 2024,Q1,2024,Equity,Equity,Common Stock,Credit,500000,USD,Head Office
+2024-02-29,February 2024,Q1,2024,Equity,Equity,Retained Earnings,Credit,445000,USD,Head Office
+2024-03-31,March 2024,Q1,2024,Asset,Current Assets,Cash and Cash Equivalents,Debit,520000,USD,Head Office
+2024-03-31,March 2024,Q1,2024,Asset,Current Assets,Accounts Receivable,Debit,360000,USD,Head Office
+2024-03-31,March 2024,Q1,2024,Asset,Current Assets,Inventory,Debit,89000,USD,Head Office
+2024-03-31,March 2024,Q1,2024,Asset,Current Assets,Prepaid Expenses,Debit,13000,USD,Head Office
+2024-03-31,March 2024,Q1,2024,Asset,Non-Current Assets,Property Plant Equipment,Debit,500000,USD,Head Office
+2024-03-31,March 2024,Q1,2024,Asset,Non-Current Assets,Accumulated Depreciation,Credit,130000,USD,Head Office
+2024-03-31,March 2024,Q1,2024,Asset,Non-Current Assets,Intangible Assets,Debit,200000,USD,Head Office
+2024-03-31,March 2024,Q1,2024,Liability,Current Liabilities,Accounts Payable,Credit,190000,USD,Head Office
+2024-03-31,March 2024,Q1,2024,Liability,Current Liabilities,Short-Term Debt,Credit,90000,USD,Head Office
+2024-03-31,March 2024,Q1,2024,Liability,Current Liabilities,Accrued Expenses,Credit,49000,USD,Head Office
+2024-03-31,March 2024,Q1,2024,Liability,Non-Current Liabilities,Long-Term Debt,Credit,290000,USD,Head Office
+2024-03-31,March 2024,Q1,2024,Equity,Equity,Common Stock,Credit,500000,USD,Head Office
+2024-03-31,March 2024,Q1,2024,Equity,Equity,Retained Earnings,Credit,465000,USD,Head Office
+2024-04-30,April 2024,Q2,2024,Asset,Current Assets,Cash and Cash Equivalents,Debit,560000,USD,Head Office
+2024-04-30,April 2024,Q2,2024,Asset,Current Assets,Accounts Receivable,Debit,380000,USD,Head Office
+2024-04-30,April 2024,Q2,2024,Asset,Current Assets,Inventory,Debit,91000,USD,Head Office
+2024-04-30,April 2024,Q2,2024,Asset,Current Assets,Prepaid Expenses,Debit,12000,USD,Head Office
+2024-04-30,April 2024,Q2,2024,Asset,Non-Current Assets,Property Plant Equipment,Debit,500000,USD,Head Office
+2024-04-30,April 2024,Q2,2024,Asset,Non-Current Assets,Accumulated Depreciation,Credit,135000,USD,Head Office
+2024-04-30,April 2024,Q2,2024,Asset,Non-Current Assets,Intangible Assets,Debit,200000,USD,Head Office
+2024-04-30,April 2024,Q2,2024,Liability,Current Liabilities,Accounts Payable,Credit,195000,USD,Head Office
+2024-04-30,April 2024,Q2,2024,Liability,Current Liabilities,Short-Term Debt,Credit,85000,USD,Head Office
+2024-04-30,April 2024,Q2,2024,Liability,Current Liabilities,Accrued Expenses,Credit,51000,USD,Head Office
+2024-04-30,April 2024,Q2,2024,Liability,Non-Current Liabilities,Long-Term Debt,Credit,285000,USD,Head Office
+2024-04-30,April 2024,Q2,2024,Equity,Equity,Common Stock,Credit,500000,USD,Head Office
+2024-04-30,April 2024,Q2,2024,Equity,Equity,Retained Earnings,Credit,485000,USD,Head Office
+2024-05-31,May 2024,Q2,2024,Asset,Current Assets,Cash and Cash Equivalents,Debit,600000,USD,Head Office
+2024-05-31,May 2024,Q2,2024,Asset,Current Assets,Accounts Receivable,Debit,400000,USD,Head Office
+2024-05-31,May 2024,Q2,2024,Asset,Current Assets,Inventory,Debit,93000,USD,Head Office
+2024-05-31,May 2024,Q2,2024,Asset,Current Assets,Prepaid Expenses,Debit,11000,USD,Head Office
+2024-05-31,May 2024,Q2,2024,Asset,Non-Current Assets,Property Plant Equipment,Debit,500000,USD,Head Office
+2024-05-31,May 2024,Q2,2024,Asset,Non-Current Assets,Accumulated Depreciation,Credit,140000,USD,Head Office
+2024-05-31,May 2024,Q2,2024,Asset,Non-Current Assets,Intangible Assets,Debit,200000,USD,Head Office
+2024-05-31,May 2024,Q2,2024,Liability,Current Liabilities,Accounts Payable,Credit,200000,USD,Head Office
+2024-05-31,May 2024,Q2,2024,Liability,Current Liabilities,Short-Term Debt,Credit,80000,USD,Head Office
+2024-05-31,May 2024,Q2,2024,Liability,Current Liabilities,Accrued Expenses,Credit,53000,USD,Head Office
+2024-05-31,May 2024,Q2,2024,Liability,Non-Current Liabilities,Long-Term Debt,Credit,280000,USD,Head Office
+2024-05-31,May 2024,Q2,2024,Equity,Equity,Common Stock,Credit,500000,USD,Head Office
+2024-05-31,May 2024,Q2,2024,Equity,Equity,Retained Earnings,Credit,505000,USD,Head Office
+2024-06-30,June 2024,Q2,2024,Asset,Current Assets,Cash and Cash Equivalents,Debit,650000,USD,Head Office
+2024-06-30,June 2024,Q2,2024,Asset,Current Assets,Accounts Receivable,Debit,420000,USD,Head Office
+2024-06-30,June 2024,Q2,2024,Asset,Current Assets,Inventory,Debit,95000,USD,Head Office
+2024-06-30,June 2024,Q2,2024,Asset,Current Assets,Prepaid Expenses,Debit,10000,USD,Head Office
+2024-06-30,June 2024,Q2,2024,Asset,Non-Current Assets,Property Plant Equipment,Debit,500000,USD,Head Office
+2024-06-30,June 2024,Q2,2024,Asset,Non-Current Assets,Accumulated Depreciation,Credit,145000,USD,Head Office
+2024-06-30,June 2024,Q2,2024,Asset,Non-Current Assets,Intangible Assets,Debit,200000,USD,Head Office
+2024-06-30,June 2024,Q2,2024,Liability,Current Liabilities,Accounts Payable,Credit,205000,USD,Head Office
+2024-06-30,June 2024,Q2,2024,Liability,Current Liabilities,Short-Term Debt,Credit,75000,USD,Head Office
+2024-06-30,June 2024,Q2,2024,Liability,Current Liabilities,Accrued Expenses,Credit,55000,USD,Head Office
+2024-06-30,June 2024,Q2,2024,Liability,Non-Current Liabilities,Long-Term Debt,Credit,275000,USD,Head Office
+2024-06-30,June 2024,Q2,2024,Equity,Equity,Common Stock,Credit,500000,USD,Head Office
+2024-06-30,June 2024,Q2,2024,Equity,Equity,Retained Earnings,Credit,525000,USD,Head Office
+2024-07-31,July 2024,Q3,2024,Asset,Current Assets,Cash and Cash Equivalents,Debit,700000,USD,Head Office
+2024-07-31,July 2024,Q3,2024,Asset,Current Assets,Accounts Receivable,Debit,440000,USD,Head Office
+2024-07-31,July 2024,Q3,2024,Asset,Current Assets,Inventory,Debit,97000,USD,Head Office
+2024-07-31,July 2024,Q3,2024,Asset,Current Assets,Prepaid Expenses,Debit,9000,USD,Head Office
+2024-07-31,July 2024,Q3,2024,Asset,Non-Current Assets,Property Plant Equipment,Debit,500000,USD,Head Office
+2024-07-31,July 2024,Q3,2024,Asset,Non-Current Assets,Accumulated Depreciation,Credit,150000,USD,Head Office
+2024-07-31,July 2024,Q3,2024,Asset,Non-Current Assets,Intangible Assets,Debit,200000,USD,Head Office
+2024-07-31,July 2024,Q3,2024,Liability,Current Liabilities,Accounts Payable,Credit,210000,USD,Head Office
+2024-07-31,July 2024,Q3,2024,Liability,Current Liabilities,Short-Term Debt,Credit,70000,USD,Head Office
+2024-07-31,July 2024,Q3,2024,Liability,Current Liabilities,Accrued Expenses,Credit,57000,USD,Head Office
+2024-07-31,July 2024,Q3,2024,Liability,Non-Current Liabilities,Long-Term Debt,Credit,270000,USD,Head Office
+2024-07-31,July 2024,Q3,2024,Equity,Equity,Common Stock,Credit,500000,USD,Head Office
+2024-07-31,July 2024,Q3,2024,Equity,Equity,Retained Earnings,Credit,545000,USD,Head Office
+2024-08-31,August 2024,Q3,2024,Asset,Current Assets,Cash and Cash Equivalents,Debit,750000,USD,Head Office
+2024-08-31,August 2024,Q3,2024,Asset,Current Assets,Accounts Receivable,Debit,460000,USD,Head Office
+2024-08-31,August 2024,Q3,2024,Asset,Current Assets,Inventory,Debit,99000,USD,Head Office
+2024-08-31,August 2024,Q3,2024,Asset,Current Assets,Prepaid Expenses,Debit,8000,USD,Head Office
+2024-08-31,August 2024,Q3,2024,Asset,Non-Current Assets,Property Plant Equipment,Debit,500000,USD,Head Office
+2024-08-31,August 2024,Q3,2024,Asset,Non-Current Assets,Accumulated Depreciation,Credit,155000,USD,Head Office
+2024-08-31,August 2024,Q3,2024,Asset,Non-Current Assets,Intangible Assets,Debit,200000,USD,Head Office
+2024-08-31,August 2024,Q3,2024,Liability,Current Liabilities,Accounts Payable,Credit,215000,USD,Head Office
+2024-08-31,August 2024,Q3,2024,Liability,Current Liabilities,Short-Term Debt,Credit,65000,USD,Head Office
+2024-08-31,August 2024,Q3,2024,Liability,Current Liabilities,Accrued Expenses,Credit,59000,USD,Head Office
+2024-08-31,August 2024,Q3,2024,Liability,Non-Current Liabilities,Long-Term Debt,Credit,265000,USD,Head Office
+2024-08-31,August 2024,Q3,2024,Equity,Equity,Common Stock,Credit,500000,USD,Head Office
+2024-08-31,August 2024,Q3,2024,Equity,Equity,Retained Earnings,Credit,565000,USD,Head Office
+2024-09-30,September 2024,Q3,2024,Asset,Current Assets,Cash and Cash Equivalents,Debit,800000,USD,Head Office
+2024-09-30,September 2024,Q3,2024,Asset,Current Assets,Accounts Receivable,Debit,480000,USD,Head Office
+2024-09-30,September 2024,Q3,2024,Asset,Current Assets,Inventory,Debit,101000,USD,Head Office
+2024-09-30,September 2024,Q3,2024,Asset,Current Assets,Prepaid Expenses,Debit,7000,USD,Head Office
+2024-09-30,September 2024,Q3,2024,Asset,Non-Current Assets,Property Plant Equipment,Debit,500000,USD,Head Office
+2024-09-30,September 2024,Q3,2024,Asset,Non-Current Assets,Accumulated Depreciation,Credit,160000,USD,Head Office
+2024-09-30,September 2024,Q3,2024,Asset,Non-Current Assets,Intangible Assets,Debit,200000,USD,Head Office
+2024-09-30,September 2024,Q3,2024,Liability,Current Liabilities,Accounts Payable,Credit,220000,USD,Head Office
+2024-09-30,September 2024,Q3,2024,Liability,Current Liabilities,Short-Term Debt,Credit,60000,USD,Head Office
+2024-09-30,September 2024,Q3,2024,Liability,Current Liabilities,Accrued Expenses,Credit,61000,USD,Head Office
+2024-09-30,September 2024,Q3,2024,Liability,Non-Current Liabilities,Long-Term Debt,Credit,260000,USD,Head Office
+2024-09-30,September 2024,Q3,2024,Equity,Equity,Common Stock,Credit,500000,USD,Head Office
+2024-09-30,September 2024,Q3,2024,Equity,Equity,Retained Earnings,Credit,585000,USD,Head Office
+2024-10-31,October 2024,Q4,2024,Asset,Current Assets,Cash and Cash Equivalents,Debit,850000,USD,Head Office
+2024-10-31,October 2024,Q4,2024,Asset,Current Assets,Accounts Receivable,Debit,500000,USD,Head Office
+2024-10-31,October 2024,Q4,2024,Asset,Current Assets,Inventory,Debit,103000,USD,Head Office
+2024-10-31,October 2024,Q4,2024,Asset,Current Assets,Prepaid Expenses,Debit,6000,USD,Head Office
+2024-10-31,October 2024,Q4,2024,Asset,Non-Current Assets,Property Plant Equipment,Debit,500000,USD,Head Office
+2024-10-31,October 2024,Q4,2024,Asset,Non-Current Assets,Accumulated Depreciation,Credit,165000,USD,Head Office
+2024-10-31,October 2024,Q4,2024,Asset,Non-Current Assets,Intangible Assets,Debit,200000,USD,Head Office
+2024-10-31,October 2024,Q4,2024,Liability,Current Liabilities,Accounts Payable,Credit,225000,USD,Head Office
+2024-10-31,October 2024,Q4,2024,Liability,Current Liabilities,Short-Term Debt,Credit,55000,USD,Head Office
+2024-10-31,October 2024,Q4,2024,Liability,Current Liabilities,Accrued Expenses,Credit,63000,USD,Head Office
+2024-10-31,October 2024,Q4,2024,Liability,Non-Current Liabilities,Long-Term Debt,Credit,255000,USD,Head Office
+2024-10-31,October 2024,Q4,2024,Equity,Equity,Common Stock,Credit,500000,USD,Head Office
+2024-10-31,October 2024,Q4,2024,Equity,Equity,Retained Earnings,Credit,605000,USD,Head Office
+2024-11-30,November 2024,Q4,2024,Asset,Current Assets,Cash and Cash Equivalents,Debit,900000,USD,Head Office
+2024-11-30,November 2024,Q4,2024,Asset,Current Assets,Accounts Receivable,Debit,520000,USD,Head Office
+2024-11-30,November 2024,Q4,2024,Asset,Current Assets,Inventory,Debit,105000,USD,Head Office
+2024-11-30,November 2024,Q4,2024,Asset,Current Assets,Prepaid Expenses,Debit,5000,USD,Head Office
+2024-11-30,November 2024,Q4,2024,Asset,Non-Current Assets,Property Plant Equipment,Debit,500000,USD,Head Office
+2024-11-30,November 2024,Q4,2024,Asset,Non-Current Assets,Accumulated Depreciation,Credit,170000,USD,Head Office
+2024-11-30,November 2024,Q4,2024,Asset,Non-Current Assets,Intangible Assets,Debit,200000,USD,Head Office
+2024-11-30,November 2024,Q4,2024,Liability,Current Liabilities,Accounts Payable,Credit,230000,USD,Head Office
+2024-11-30,November 2024,Q4,2024,Liability,Current Liabilities,Short-Term Debt,Credit,50000,USD,Head Office
+2024-11-30,November 2024,Q4,2024,Liability,Current Liabilities,Accrued Expenses,Credit,65000,USD,Head Office
+2024-11-30,November 2024,Q4,2024,Liability,Non-Current Liabilities,Long-Term Debt,Credit,250000,USD,Head Office
+2024-11-30,November 2024,Q4,2024,Equity,Equity,Common Stock,Credit,500000,USD,Head Office
+2024-11-30,November 2024,Q4,2024,Equity,Equity,Retained Earnings,Credit,625000,USD,Head Office
+2024-12-31,December 2024,Q4,2024,Asset,Current Assets,Cash and Cash Equivalents,Debit,950000,USD,Head Office
+2024-12-31,December 2024,Q4,2024,Asset,Current Assets,Accounts Receivable,Debit,540000,USD,Head Office
+2024-12-31,December 2024,Q4,2024,Asset,Current Assets,Inventory,Debit,107000,USD,Head Office
+2024-12-31,December 2024,Q4,2024,Asset,Current Assets,Prepaid Expenses,Debit,4000,USD,Head Office
+2024-12-31,December 2024,Q4,2024,Asset,Non-Current Assets,Property Plant Equipment,Debit,500000,USD,Head Office
+2024-12-31,December 2024,Q4,2024,Asset,Non-Current Assets,Accumulated Depreciation,Credit,175000,USD,Head Office
+2024-12-31,December 2024,Q4,2024,Asset,Non-Current Assets,Intangible Assets,Debit,200000,USD,Head Office
+2024-12-31,December 2024,Q4,2024,Liability,Current Liabilities,Accounts Payable,Credit,235000,USD,Head Office
+2024-12-31,December 2024,Q4,2024,Liability,Current Liabilities,Short-Term Debt,Credit,45000,USD,Head Office
+2024-12-31,December 2024,Q4,2024,Liability,Current Liabilities,Accrued Expenses,Credit,67000,USD,Head Office
+2024-12-31,December 2024,Q4,2024,Liability,Non-Current Liabilities,Long-Term Debt,Credit,245000,USD,Head Office
+2024-12-31,December 2024,Q4,2024,Equity,Equity,Common Stock,Credit,500000,USD,Head Office
+2024-12-31,December 2024,Q4,2024,Equity,Equity,Retained Earnings,Credit,645000,USD,Head Office
+2025-01-31,January 2025,Q1,2025,Asset,Current Assets,Cash and Cash Equivalents,Debit,1000000,USD,Head Office
+2025-01-31,January 2025,Q1,2025,Asset,Current Assets,Accounts Receivable,Debit,560000,USD,Head Office
+2025-01-31,January  2025,Q1,2025,Asset,Current Assets,Inventory,Debit,109000,USD,Head Office
+2025-01-31,January 2025,Q1,2025,Asset,Current Assets,Prepaid Expenses,Debit,3000,USD,Head Office
+2025-01-31,January 2025,Q1,2025,Asset,Non-Current Assets,Property Plant Equipment,Debit,500000,USD,Head Office
+2025-01-31,January 2025,Q1,2025,Asset,Non-Current Assets,Accumulated Depreciation,Credit,180000,USD,Head Office
+2025-01-31,January 2025,Q1,2025,Asset,Non-Current Assets,Intangible Assets,Debit,200000,USD,Head Office
+2025-01-31,January 2025,Q1,2025,Liability,Current Liabilities,Accounts Payable,Credit,240000,USD,Head Office
+2025-01-31,January 2025,Q1,2025,Liability,Current Liabilities,Short-Term Debt,Credit,40000,USD,Head Office
+2025-01-31,January 2025,Q1,2025,Liability,Current Liabilities,Accrued Expenses,Credit,69000,USD,Head Office
+2025-01-31,January 2025,Q1,2025,Liability,Non-Current Liabilities,Long-Term Debt,Credit,240000,USD,Head Office
+2025-01-31,January 2025,Q1,2025,Equity,Equity,Common Stock,Credit,500000,USD,Head Office
+2025-01-31,January 2025,Q1,2025,Equity,Equity,Retained Earnings,Credit,665000,USD,Head Office
+2025-02-28,February 2025,Q1,2025,Asset,Current Assets,Cash and Cash Equivalents,Debit,1050000,USD,Head Office
+2025-02-28,February 2025,Q1,2025,Asset,Current Assets,Accounts Receivable,Debit,580000,USD,Head Office
+2025-02-28,February 2025,Q1,2025,Asset,Current Assets,Inventory,Debit,111000,USD,Head Office
+2025-02-28,February 2025,Q1,2025,Asset,Current Assets,Prepaid Expenses,Debit,2000,USD,Head Office
+2025-02-28,February 2025,Q1,2025,Asset,Non-Current Assets,Property Plant Equipment,Debit,500000,USD,Head Office
+2025-02-28,February 2025,Q1,2025,Asset,Non-Current Assets,Accumulated Depreciation,Credit,185000,USD,Head Office
+2025-02-28,February 2025,Q1,2025,Asset,Non-Current Assets,Intangible Assets,Debit,200000,USD,Head Office
+2025-02-28,February 2025,Q1,2025,Liability,Current Liabilities,Accounts Payable,Credit,245000,USD,Head Office
+2025-02-28,February 2025,Q1,2025,Liability,Current Liabilities,Short-Term Debt,Credit,35000,USD,Head Office
+2025-02-28,February 2025,Q1,2025,Liability,Current Liabilities,Accrued Expenses,Credit,71000,USD,Head Office
+2025-02-28,February 2025,Q1,2025,Liability,Non-Current Liabilities,Long-Term Debt,Credit,235000,USD,Head Office
+2025-02-28,February 2025,Q1,2025,Equity,Equity,Common Stock,Credit,500000,USD,Head Office
+2025-02-28,February 2025,Q1,2025,Equity,Equity,Retained Earnings,Credit,685000,USD,Head Office
+2025-03-31,March 2025,Q1,2025,Asset,Current Assets,Cash and Cash Equivalents,Debit,1100000,USD,Head Office
+2025-03-31,March 2025,Q1,2025,Asset,Current Assets,Accounts Receivable,Debit,600000,USD,Head Office
+2025-03-31,March 2025,Q1,2025,Asset,Current Assets,Inventory,Debit,113000,USD,Head Office
+2025-03-31,March 2025,Q1,2025,Asset,Current Assets,Prepaid Expenses,Debit,1000,USD,Head Office
+2025-03-31,March 2025,Q1,2025,Asset,Non-Current Assets,Property Plant Equipment,Debit,500000,USD,Head Office
+2025-03-31,March 2025,Q1,2025,Asset,Non-Current Assets,Accumulated Depreciation,Credit,190000,USD,Head Office
+2025-03-31,March 2025,Q1,2025,Asset,Non-Current Assets,Intangible Assets,Debit,200000,USD,Head Office
+2025-03-31,March 2025,Q1,2025,Liability,Current Liabilities,Accounts Payable,Credit,250000,USD,Head Office
+2025-03-31,March 2025,Q1,2025,Liability,Current Liabilities,Short-Term Debt,Credit,30000,USD,Head Office
+2025-03-31,March 2025,Q1,2025,Liability,Current Liabilities,Accrued Expenses,Credit,73000,USD,Head Office
+2025-03-31,March 2025,Q1,2025,Liability,Non-Current Liabilities,Long-Term Debt,Credit,230000,USD,Head Office
+2025-03-31,March 2025,Q1,2025,Equity,Equity,Common Stock,Credit,500000,USD,Head Office
+2025-03-31,March 2025,Q1,2025,Equity,Equity,Retained Earnings,Credit,705000,USD,Head Office

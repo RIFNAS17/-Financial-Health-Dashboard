@@ -1,0 +1,106 @@
+Date,Month,Quarter,Year,Category,SubCategory,CashFlowType,Description,AmountUSD,Currency,Entity
+2024-01-31,January 2024,Q1,2024,Operating,Collections from Customers,Inflow,Cash received from software licenses and support,195000,USD,Head Office
+2024-01-31,January 2024,Q1,2024,Operating,Payments to Suppliers,Outflow,Cash paid to vendors and contractors,(70000),USD,Head Office
+2024-01-31,January 2024,Q1,2024,Operating,Payments to Employees,Outflow,Salaries and wages paid,(95000),USD,Head Office
+2024-01-31,January 2024,Q1,2024,Operating,Operating Expenses Paid,Outflow,Rent, utilities, marketing, admin,(30000),USD,Head Office
+2024-01-31,January 2024,Q1,2024,Investing,Purchase of Equipment,Outflow,Capital expenditure on hardware,(25000),USD,Head Office
+2024-01-31,January 2024,Q1,2024,Financing,Loan Repayment,Outflow,Monthly short-term debt repayment,(10000),USD,Head Office
+2024-01-31,January 2024,Q1,2024,Financing,Interest Received,Inflow,Interest income on bank balances,2500,USD,Head Office
+2024-02-29,February 2024,Q1,2024,Operating,Collections from Customers,Inflow,Cash received from software licenses and support,205000,USD,Head Office
+2024-02-29,February 2024,Q1,2024,Operating,Payments to Suppliers,Outflow,Cash paid to vendors and contractors,(73000),USD,Head Office
+2024-02-29,February 2024,Q1,2024,Operating,Payments to Employees,Outflow,Salaries and wages paid,(98000),USD,Head Office
+2024-02-29,February 2024,Q1,2024,Operating,Operating Expenses Paid,Outflow,Rent, utilities, marketing, admin,(31000),USD,Head Office
+2024-02-29,February 2024,Q1,2024,Investing,Purchase of Equipment,Outflow,Capital expenditure on hardware,(20000),USD,Head Office
+2024-02-29,February 2024,Q1,2024,Financing,Loan Repayment,Outflow,Monthly short-term debt repayment,(5000),USD,Head Office
+2024-02-29,February 2024,Q1,2024,Financing,Interest Received,Inflow,Interest income on bank balances,2600,USD,Head Office
+2024-03-31,March 2024,Q1,2024,Operating,Collections from Customers,Inflow,Cash received from software licenses and support,220000,USD,Head Office
+2024-03-31,March 2024,Q1,2024,Operating,Payments to Suppliers,Outflow,Cash paid to vendors and contractors,(76000),USD,Head Office
+2024-03-31,March 2024,Q1,2024,Operating,Payments to Employees,Outflow,Salaries and wages paid,(103000),USD,Head Office
+2024-03-31,March 2024,Q1,2024,Operating,Operating Expenses Paid,Outflow,Rent, utilities, marketing, admin,(32000),USD,Head Office
+2024-03-31,March 2024,Q1,2024,Investing,Purchase of Equipment,Outflow,Capital expenditure on hardware,(15000),USD,Head Office
+2024-03-31,March 2024,Q1,2024,Financing,Loan Repayment,Outflow,Monthly short-term debt repayment,(5000),USD,Head Office
+2024-03-31,March 2024,Q1,2024,Financing,Interest Received,Inflow,Interest income on bank balances,2800,USD,Head Office
+2024-04-30,April 2024,Q2,2024,Operating,Collections from Customers,Inflow,Cash received from software licenses and support,235000,USD,Head Office
+2024-04-30,April 2024,Q2,2024,Operating,Payments to Suppliers,Outflow,Cash paid to vendors and contractors,(79000),USD,Head Office
+2024-04-30,April 2024,Q2,2024,Operating,Payments to Employees,Outflow,Salaries and wages paid,(108000),USD,Head Office
+2024-04-30,April 2024,Q2,2024,Operating,Operating Expenses Paid,Outflow,Rent, utilities, marketing, admin,(33000),USD,Head Office
+2024-04-30,April 2024,Q2,2024,Investing,Purchase of Equipment,Outflow,Capital expenditure on hardware,(18000),USD,Head Office
+2024-04-30,April 2024,Q2,2024,Financing,Loan Repayment,Outflow,Monthly short-term debt repayment,(5000),USD,Head Office
+2024-04-30,April 2024,Q2,2024,Financing,Interest Received,Inflow,Interest income on bank balances,3000,USD,Head Office
+2024-05-31,May 2024,Q2,2024,Operating,Collections from Customers,Inflow,Cash received from software licenses and support,245000,USD,Head Office
+2024-05-31,May 2024,Q2,2024,Operating,Payments to Suppliers,Outflow,Cash paid to vendors and contractors,(82000),USD,Head Office
+2024-05-31,May 2024,Q2,2024,Operating,Payments to Employees,Outflow,Salaries and wages paid,(111000),USD,Head Office
+2024-05-31,May 2024,Q2,2024,Operating,Operating Expenses Paid,Outflow,Rent, utilities, marketing, admin,(34000),USD,Head Office
+2024-05-31,May 2024,Q2,2024,Investing,Purchase of Equipment,Outflow,Capital expenditure on hardware,(22000),USD,Head Office
+2024-05-31,May 2024,Q2,2024,Financing,Loan Repayment,Outflow,Monthly short-term debt repayment,(5000),USD,Head Office
+2024-05-31,May 2024,Q2,2024,Financing,Interest Received,Inflow,Interest income on bank balances,3200,USD,Head Office
+2024-06-30,June 2024,Q2,2024,Operating,Collections from Customers,Inflow,Cash received from software licenses and support,260000,USD,Head Office
+2024-06-30,June 2024,Q2,2024,Operating,Payments to Suppliers,Outflow,Cash paid to vendors and contractors,(85000),USD,Head Office
+2024-06-30,June 2024,Q2,2024,Operating,Payments to Employees,Outflow,Salaries and wages paid,(115000),USD,Head Office
+2024-06-30,June 2024,Q2,2024,Operating,Operating Expenses Paid,Outflow,Rent, utilities, marketing, admin,(35000),USD,Head Office
+2024-06-30,June 2024,Q2,2024,Investing,Purchase of Equipment,Outflow,Capital expenditure on hardware,(20000),USD,Head Office
+2024-06-30,June 2024,Q2,2024,Financing,Loan Repayment,Outflow,Monthly short-term debt repayment,(5000),USD,Head Office
+2024-06-30,June 2024,Q2,2024,Financing,Interest Received,Inflow,Interest income on bank balances,3400,USD,Head Office
+2024-07-31,July 2024,Q3,2024,Operating,Collections from Customers,Inflow,Cash received from software licenses and support,270000,USD,Head Office
+2024-07-31,July 2024,Q3,2024,Operating,Payments to Suppliers,Outflow,Cash paid to vendors and contractors,(88000),USD,Head Office
+2024-07-31,July 2024,Q3,2024,Operating,Payments to Employees,Outflow,Salaries and wages paid,(118000),USD,Head Office
+2024-07-31,July 2024,Q3,2024,Operating,Operating Expenses Paid,Outflow,Rent, utilities, marketing, admin,(36000),USD,Head Office
+2024-07-31,July 2024,Q3,2024,Investing,Purchase of Equipment,Outflow,Capital expenditure on hardware,(24000),USD,Head Office
+2024-07-31,July 2024,Q3,2024,Financing,Loan Repayment,Outflow,Monthly short-term debt repayment,(5000),USD,Head Office
+2024-07-31,July 2024,Q3,2024,Financing,Interest Received,Inflow,Interest income on bank balances,3600,USD,Head Office
+2024-08-31,August 2024,Q3,2024,Operating,Collections from Customers,Inflow,Cash received from software licenses and support,280000,USD,Head Office
+2024-08-31,August 2024,Q3,2024,Operating,Payments to Suppliers,Outflow,Cash paid to vendors and contractors,(91000),USD,Head Office
+2024-08-31,August 2024,Q3,2024,Operating,Payments to Employees,Outflow,Salaries and wages paid,(121000),USD,Head Office
+2024-08-31,August 2024,Q3,2024,Operating,Operating Expenses Paid,Outflow,Rent, utilities, marketing, admin,(37000),USD,Head Office
+2024-08-31,August 2024,Q3,2024,Investing,Purchase of Equipment,Outflow,Capital expenditure on hardware,(26000),USD,Head Office
+2024-08-31,August 2024,Q3,2024,Financing,Loan Repayment,Outflow,Monthly short-term debt repayment,(5000),USD,Head Office
+2024-08-31,August 2024,Q3,2024,Financing,Interest Received,Inflow,Interest income on bank balances,3800,USD,Head Office
+2024-09-30,September 2024,Q3,2024,Operating,Collections from Customers,Inflow,Cash received from software licenses and support,295000,USD,Head Office
+2024-09-30,September 2024,Q3,2024,Operating,Payments to Suppliers,Outflow,Cash paid to vendors and contractors,(94000),USD,Head Office
+2024-09-30,September 2024,Q3,2024,Operating,Payments to Employees,Outflow,Salaries and wages paid,(125000),USD,Head Office
+2024-09-30,September 2024,Q3,2024,Operating,Operating Expenses Paid,Outflow,Rent, utilities, marketing, admin,(38000),USD,Head Office
+2024-09-30,September 2024,Q3,2024,Investing,Purchase of Equipment,Outflow,Capital expenditure on hardware,(28000),USD,Head Office
+2024-09-30,September 2024,Q3,2024,Financing,Loan Repayment,Outflow,Monthly short-term debt repayment,(5000),USD,Head Office
+2024-09-30,September 2024,Q3,2024,Financing,Interest Received,Inflow,Interest income on bank balances,4000,USD,Head Office
+2024-10-31,October 2024,Q4,2024,Operating,Collections from Customers,Inflow,Cash received from software licenses and support,305000,USD,Head Office
+2024-10-31,October 2024,Q4,2024,Operating,Payments to Suppliers,Outflow,Cash paid to vendors and contractors,(97000),USD,Head Office
+2024-10-31,October 2024,Q4,2024,Operating,Payments to Employees,Outflow,Salaries and wages paid,(128000),USD,Head Office
+2024-10-31,October 2024,Q4,2024,Operating,Operating Expenses Paid,Outflow,Rent, utilities, marketing, admin,(39000),USD,Head Office
+2024-10-31,October 2024,Q4,2024,Investing,Purchase of Equipment,Outflow,Capital expenditure on hardware,(30000),USD,Head Office
+2024-10-31,October 2024,Q4,2024,Financing,Loan Repayment,Outflow,Monthly short-term debt repayment,(5000),USD,Head Office
+2024-10-31,October 2024,Q4,2024,Financing,Interest Received,Inflow,Interest income on bank balances,4200,USD,Head Office
+2024-11-30,November 2024,Q4,2024,Operating,Collections from Customers,Inflow,Cash received from software licenses and support,315000,USD,Head Office
+2024-11-30,November 2024,Q4,2024,Operating,Payments to Suppliers,Outflow,Cash paid to vendors and contractors,(100000),USD,Head Office
+2024-11-30,November 2024,Q4,2024,Operating,Payments to Employees,Outflow,Salaries and wages paid,(132000),USD,Head Office
+2024-11-30,November 2024,Q4,2024,Operating,Operating Expenses Paid,Outflow,Rent, utilities, marketing, admin,(40000),USD,Head Office
+2024-11-30,November 2024,Q4,2024,Investing,Purchase of Equipment,Outflow,Capital expenditure on hardware,(32000),USD,Head Office
+2024-11-30,November 2024,Q4,2024,Financing,Loan Repayment,Outflow,Monthly short-term debt repayment,(5000),USD,Head Office
+2024-11-30,November 2024,Q4,2024,Financing,Interest Received,Inflow,Interest income on bank balances,4400,USD,Head Office
+2024-12-31,December 2024,Q4,2024,Operating,Collections from Customers,Inflow,Cash received from software licenses and support,330000,USD,Head Office
+2024-12-31,December 2024,Q4,2024,Operating,Payments to Suppliers,Outflow,Cash paid to vendors and contractors,(103000),USD,Head Office
+2024-12-31,December 2024,Q4,2024,Operating,Payments to Employees,Outflow,Salaries and wages paid,(136000),USD,Head Office
+2024-12-31,December 2024,Q4,2024,Operating,Operating Expenses Paid,Outflow,Rent, utilities, marketing, admin,(41000),USD,Head Office
+2024-12-31,December 2024,Q4,2024,Investing,Purchase of Equipment,Outflow,Capital expenditure on hardware,(34000),USD,Head Office
+2024-12-31,December 2024,Q4,2024,Financing,Loan Repayment,Outflow,Monthly short-term debt repayment,(5000),USD,Head Office
+2024-12-31,December 2024,Q4,2024,Financing,Interest Received,Inflow,Interest income on bank balances,4600,USD,Head Office
+2025-01-31,January 2025,Q1,2025,Operating,Collections from Customers,Inflow,Cash received from software licenses and support,340000,USD,Head Office
+2025-01-31,January 2025,Q1,2025,Operating,Payments to Suppliers,Outflow,Cash paid to vendors and contractors,(106000),USD,Head Office
+2025-01-31,January 2025,Q1,2025,Operating,Payments to Employees,Outflow,Salaries and wages paid,(139000),USD,Head Office
+2025-01-31,January 2025,Q1,2025,Operating,Operating Expenses Paid,Outflow,Rent, utilities, marketing, admin,(42000),USD,Head Office
+2025-01-31,January 2025,Q1,2025,Investing,Purchase of Equipment,Outflow,Capital expenditure on hardware,(36000),USD,Head Office
+2025-01-31,January 2025,Q1,2025,Financing,Loan Repayment,Outflow,Monthly short-term debt repayment,(5000),USD,Head Office
+2025-01-31,January 2025,Q1,2025,Financing,Interest Received,Inflow,Interest income on bank balances,4800,USD,Head Office
+2025-02-28,February 2025,Q1,2025,Operating,Collections from Customers,Inflow,Cash received from software licenses and support,350000,USD,Head Office
+2025-02-28,February 2025,Q1,2025,Operating,Payments to Suppliers,Outflow,Cash paid to vendors and contractors,(109000),USD,Head Office
+2025-02-28,February 2025,Q1,2025,Operating,Payments to Employees,Outflow,Salaries and wages paid,(142000),USD,Head Office
+2025-02-28,February 2025,Q1,2025,Operating,Operating Expenses Paid,Outflow,Rent, utilities, marketing, admin,(43000),USD,Head Office
+2025-02-28,February 2025,Q1,2025,Investing,Purchase of Equipment,Outflow,Capital expenditure on hardware,(38000),USD,Head Office
+2025-02-28,February 2025,Q1,2025,Financing,Loan Repayment,Outflow,Monthly short-term debt repayment,(5000),USD,Head Office
+2025-02-28,February 2025,Q1,2025,Financing,Interest Received,Inflow,Interest income on bank balances,5000,USD,Head Office
+2025-03-31,March 2025,Q1,2025,Operating,Collections from Customers,Inflow,Cash received from software licenses and support,365000,USD,Head Office
+2025-03-31,March 2025,Q1,2025,Operating,Payments to Suppliers,Outflow,Cash paid to vendors and contractors,(112000),USD,Head Office
+2025-03-31,March 2025,Q1,2025,Operating,Payments to Employees,Outflow,Salaries and wages paid,(145000),USD,Head Office
+2025-03-31,March 2025,Q1,2025,Operating,Operating Expenses Paid,Outflow,Rent, utilities, marketing, admin,(44000),USD,Head Office
+2025-03-31,March 2025,Q1,2025,Investing,Purchase of Equipment,Outflow,Capital expenditure on hardware,(40000),USD,Head Office
+2025-03-31,March 2025,Q1,2025,Financing,Loan Repayment,Outflow,Monthly short-term debt repayment,(5000),USD,Head Office
+2025-03-31,March 2025,Q1,2025,Financing,Interest Received,Inflow,Interest income on bank balances,5200,USD,Head Office

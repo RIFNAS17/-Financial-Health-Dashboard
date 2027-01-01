@@ -1,0 +1,166 @@
+Date,Month,Quarter,Year,AccountCategory,AccountSubCategory,AccountName,TransactionType,AmountUSD,Currency,Entity,Department
+2024-01-31,January 2024,Q1,2024,Revenue,Product Sales,Software Licenses,Credit,125000,USD,Head Office,Sales
+2024-01-31,January 2024,Q1,2024,Revenue,Product Sales,Support & Maintenance,Credit,45000,USD,Head Office,Sales
+2024-01-31,January 2024,Q1,2024,Revenue,Services,Consulting,Credit,30000,USD,Head Office,Services
+2024-01-31,January 2024,Q1,2024,COGS,Product Costs,Software Licenses COGS,Debit,50000,USD,Head Office,Operations
+2024-01-31,January 2024,Q1,2024,COGS,Product Costs,Support COGS,Debit,20000,USD,Head Office,Operations
+2024-01-31,January 2024,Q1,2024,Operating Expense,Salaries,Engineering Salaries,Debit,60000,USD,Head Office,Engineering
+2024-01-31,January 2024,Q1,2024,Operating Expense,Salaries,Sales Salaries,Debit,35000,USD,Head Office,Sales
+2024-01-31,January 2024,Q1,2024,Operating Expense,Marketing,Digital Ads,Debit,15000,USD,Head Office,Marketing
+2024-01-31,January 2024,Q1,2024,Operating Expense,Office & Admin,Rent,Debit,12000,USD,Head Office,Admin
+2024-01-31,January 2024,Q1,2024,Operating Expense,Office & Admin,Utilities,Debit,3000,USD,Head Office,Admin
+2024-01-31,January 2024,Q1,2024,Other Income/Expense,Interest,Interest Income,Credit,2500,USD,Head Office,Finance
+2024-02-29,February 2024,Q1,2024,Revenue,Product Sales,Software Licenses,Credit,130000,USD,Head Office,Sales
+2024-02-29,February 2024,Q1,2024,Revenue,Product Sales,Support & Maintenance,Credit,47000,USD,Head Office,Sales
+2024-02-29,February 2024,Q1,2024,Revenue,Services,Consulting,Credit,32000,USD,Head Office,Services
+2024-02-29,February 2024,Q1,2024,COGS,Product Costs,Software Licenses COGS,Debit,52000,USD,Head Office,Operations
+2024-02-29,February 2024,Q1,2024,COGS,Product Costs,Support COGS,Debit,21000,USD,Head Office,Operations
+2024-02-29,February 2024,Q1,2024,Operating Expense,Salaries,Engineering Salaries,Debit,62000,USD,Head Office,Engineering
+2024-02-29,February 2024,Q1,2024,Operating Expense,Salaries,Sales Salaries,Debit,36000,USD,Head Office,Sales
+2024-02-29,February 2024,Q1,2024,Operating Expense,Marketing,Digital Ads,Debit,16000,USD,Head Office,Marketing
+2024-02-29,February 2024,Q1,2024,Operating Expense,Office & Admin,Rent,Debit,12000,USD,Head Office,Admin
+2024-02-29,February 2024,Q1,2024,Operating Expense,Office & Admin,Utilities,Debit,3200,USD,Head Office,Admin
+2024-02-29,February 2024,Q1,2024,Other Income/Expense,Interest,Interest Income,Credit,2600,USD,Head Office,Finance
+2024-03-31,March 2024,Q1,2024,Revenue,Product Sales,Software Licenses,Credit,140000,USD,Head Office,Sales
+2024-03-31,March 2024,Q1,2024,Revenue,Product Sales,Support & Maintenance,Credit,49000,USD,Head Office,Sales
+2024-03-31,March 2024,Q1,2024,Revenue,Services,Consulting,Credit,35000,USD,Head Office,Services
+2024-03-31,March 2024,Q1,2024,COGS,Product Costs,Software Licenses COGS,Debit,56000,USD,Head Office,Operations
+2024-03-31,March 2024,Q1,2024,COGS,Product Costs,Support COGS,Debit,23000,USD,Head Office,Operations
+2024-03-31,March 2024,Q1,2024,Operating Expense,Salaries,Engineering Salaries,Debit,65000,USD,Head Office,Engineering
+2024-03-31,March 2024,Q1,2024,Operating Expense,Salaries,Sales Salaries,Debit,38000,USD,Head Office,Sales
+2024-03-31,March 2024,Q1,2024,Operating Expense,Marketing,Digital Ads,Debit,17000,USD,Head Office,Marketing
+2024-03-31,March 2024,Q1,2024,Operating Expense,Office & Admin,Rent,Debit,12000,USD,Head Office,Admin
+2024-03-31,March 2024,Q1,2024,Operating Expense,Office & Admin,Utilities,Debit,3400,USD,Head Office,Admin
+2024-03-31,March 2024,Q1,2024,Other Income/Expense,Interest,Interest Income,Credit,2800,USD,Head Office,Finance
+2024-04-30,April 2024,Q2,2024,Revenue,Product Sales,Software Licenses,Credit,150000,USD,Head Office,Sales
+2024-04-30,April 2024,Q2,2024,Revenue,Product Sales,Support & Maintenance,Credit,51000,USD,Head Office,Sales
+2024-04-30,April 2024,Q2,2024,Revenue,Services,Consulting,Credit,38000,USD,Head Office,Services
+2024-04-30,April 2024,Q2,2024,COGS,Product Costs,Software Licenses COGS,Debit,60000,USD,Head Office,Operations
+2024-04-30,April 2024,Q2,2024,COGS,Product Costs,Support COGS,Debit,25000,USD,Head Office,Operations
+2024-04-30,April 2024,Q2,2024,Operating Expense,Salaries,Engineering Salaries,Debit,68000,USD,Head Office,Engineering
+2024-04-30,April 2024,Q2,2024,Operating Expense,Salaries,Sales Salaries,Debit,40000,USD,Head Office,Sales
+2024-04-30,April 2024,Q2,2024,Operating Expense,Marketing,Digital Ads,Debit,18000,USD,Head Office,Marketing
+2024-04-30,April 2024,Q2,2024,Operating Expense,Office & Admin,Rent,Debit,12000,USD,Head Office,Admin
+2024-04-30,April 2024,Q2,2024,Operating Expense,Office & Admin,Utilities,Debit,3600,USD,Head Office,Admin
+2024-04-30,April 2024,Q2,2024,Other Income/Expense,Interest,Interest Income,Credit,3000,USD,Head Office,Finance
+2024-05-31,May 2024,Q2,2024,Revenue,Product Sales,Software Licenses,Credit,155000,USD,Head Office,Sales
+2024-05-31,May 2024,Q2,2024,Revenue,Product Sales,Support & Maintenance,Credit,53000,USD,Head Office,Sales
+2024-05-31,May 2024,Q2,2024,Revenue,Services,Consulting,Credit,40000,USD,Head Office,Services
+2024-05-31,May 2024,Q2,2024,COGS,Product Costs,Software Licenses COGS,Debit,62000,USD,Head Office,Operations
+2024-05-31,May 2024,Q2,2024,COGS,Product Costs,Support COGS,Debit,26000,USD,Head Office,Operations
+2024-05-31,May 2024,Q2,2024,Operating Expense,Salaries,Engineering Salaries,Debit,70000,USD,Head Office,Engineering
+2024-05-31,May 2024,Q2,2024,Operating Expense,Salaries,Sales Salaries,Debit,41000,USD,Head Office,Sales
+2024-05-31,May 2024,Q2,2024,Operating Expense,Marketing,Digital Ads,Debit,19000,USD,Head Office,Marketing
+2024-05-31,May 2024,Q2,2024,Operating Expense,Office & Admin,Rent,Debit,12000,USD,Head Office,Admin
+2024-05-31,May 2024,Q2,2024,Operating Expense,Office & Admin,Utilities,Debit,3800,USD,Head Office,Admin
+2024-05-31,May 2024,Q2,2024,Other Income/Expense,Interest,Interest Income,Credit,3200,USD,Head Office,Finance
+2024-06-30,June 2024,Q2,2024,Revenue,Product Sales,Software Licenses,Credit,165000,USD,Head Office,Sales
+2024-06-30,June 2024,Q2,2024,Revenue,Product Sales,Support & Maintenance,Credit,55000,USD,Head Office,Sales
+2024-06-30,June 2024,Q2,2024,Revenue,Services,Consulting,Credit,42000,USD,Head Office,Services
+2024-06-30,June 2024,Q2,2024,COGS,Product Costs,Software Licenses COGS,Debit,66000,USD,Head Office,Operations
+2024-06-30,June 2024,Q2,2024,COGS,Product Costs,Support COGS,Debit,27000,USD,Head Office,Operations
+2024-06-30,June 2024,Q2,2024,Operating Expense,Salaries,Engineering Salaries,Debit,72000,USD,Head Office,Engineering
+2024-06-30,June 2024,Q2,2024,Operating Expense,Salaries,Sales Salaries,Debit,43000,USD,Head Office,Sales
+2024-06-30,June 2024,Q2,2024,Operating Expense,Marketing,Digital Ads,Debit,20000,USD,Head Office,Marketing
+2024-06-30,June 2024,Q2,2024,Operating Expense,Office & Admin,Rent,Debit,12000,USD,Head Office,Admin
+2024-06-30,June 2024,Q2,2024,Operating Expense,Office & Admin,Utilities,Debit,4000,USD,Head Office,Admin
+2024-06-30,June 2024,Q2,2024,Other Income/Expense,Interest,Interest Income,Credit,3400,USD,Head Office,Finance
+2024-07-31,July 2024,Q3,2024,Revenue,Product Sales,Software Licenses,Credit,170000,USD,Head Office,Sales
+2024-07-31,July 2024,Q3,2024,Revenue,Product Sales,Support & Maintenance,Credit,57000,USD,Head Office,Sales
+2024-07-31,July 2024,Q3,2024,Revenue,Services,Consulting,Credit,44000,USD,Head Office,Services
+2024-07-31,July 2024,Q3,2024,COGS,Product Costs,Software Licenses COGS,Debit,68000,USD,Head Office,Operations
+2024-07-31,July 2024,Q3,2024,COGS,Product Costs,Support COGS,Debit,28000,USD,Head Office,Operations
+2024-07-31,July 2024,Q3,2024,Operating Expense,Salaries,Engineering Salaries,Debit,74000,USD,Head Office,Engineering
+2024-07-31,July 2024,Q3,2024,Operating Expense,Salaries,Sales Salaries,Debit,44000,USD,Head Office,Sales
+2024-07-31,July 2024,Q3,2024,Operating Expense,Marketing,Digital Ads,Debit,21000,USD,Head Office,Marketing
+2024-07-31,July 2024,Q3,2024,Operating Expense,Office & Admin,Rent,Debit,12000,USD,Head Office,Admin
+2024-07-31,July 2024,Q3,2024,Operating Expense,Office & Admin,Utilities,Debit,4200,USD,Head Office,Admin
+2024-07-31,July 2024,Q3,2024,Other Income/Expense,Interest,Interest Income,Credit,3600,USD,Head Office,Finance
+2024-08-31,August 2024,Q3,2024,Revenue,Product Sales,Software Licenses,Credit,175000,USD,Head Office,Sales
+2024-08-31,August 2024,Q3,2024,Revenue,Product Sales,Support & Maintenance,Credit,59000,USD,Head Office,Sales
+2024-08-31,August 2024,Q3,2024,Revenue,Services,Consulting,Credit,46000,USD,Head Office,Services
+2024-08-31,August 2024,Q3,2024,COGS,Product Costs,Software Licenses COGS,Debit,70000,USD,Head Office,Operations
+2024-08-31,August 2024,Q3,2024,COGS,Product Costs,Support COGS,Debit,29000,USD,Head Office,Operations
+2024-08-31,August 2024,Q3,2024,Operating Expense,Salaries,Engineering Salaries,Debit,76000,USD,Head Office,Engineering
+2024-08-31,August 2024,Q3,2024,Operating Expense,Salaries,Sales Salaries,Debit,45000,USD,Head Office,Sales
+2024-08-31,August 2024,Q3,2024,Operating Expense,Marketing,Digital Ads,Debit,22000,USD,Head Office,Marketing
+2024-08-31,August 2024,Q3,2024,Operating Expense,Office & Admin,Rent,Debit,12000,USD,Head Office,Admin
+2024-08-31,August 2024,Q3,2024,Operating Expense,Office & Admin,Utilities,Debit,4400,USD,Head Office,Admin
+2024-08-31,August 2024,Q3,2024,Other Income/Expense,Interest,Interest Income,Credit,3800,USD,Head Office,Finance
+2024-09-30,September 2024,Q3,2024,Revenue,Product Sales,Software Licenses,Credit,185000,USD,Head Office,Sales
+2024-09-30,September 2024,Q3,2024,Revenue,Product Sales,Support & Maintenance,Credit,61000,USD,Head Office,Sales
+2024-09-30,September 2024,Q3,2024,Revenue,Services,Consulting,Credit,48000,USD,Head Office,Services
+2024-09-30,September 2024,Q3,2024,COGS,Product Costs,Software Licenses COGS,Debit,74000,USD,Head Office,Operations
+2024-09-30,September 2024,Q3,2024,COGS,Product Costs,Support COGS,Debit,31000,USD,Head Office,Operations
+2024-09-30,September 2024,Q3,2024,Operating Expense,Salaries,Engineering Salaries,Debit,78000,USD,Head Office,Engineering
+2024-09-30,September 2024,Q3,2024,Operating Expense,Salaries,Sales Salaries,Debit,47000,USD,Head Office,Sales
+2024-09-30,September 2024,Q3,2024,Operating Expense,Marketing,Digital Ads,Debit,23000,USD,Head Office,Marketing
+2024-09-30,September 2024,Q3,2024,Operating Expense,Office & Admin,Rent,Debit,12000,USD,Head Office,Admin
+2024-09-30,September 2024,Q3,2024,Operating Expense,Office & Admin,Utilities,Debit,4600,USD,Head Office,Admin
+2024-09-30,September 2024,Q3,2024,Other Income/Expense,Interest,Interest Income,Credit,4000,USD,Head Office,Finance
+2024-10-31,October 2024,Q4,2024,Revenue,Product Sales,Software Licenses,Credit,190000,USD,Head Office,Sales
+2024-10-31,October 2024,Q4,2024,Revenue,Product Sales,Support & Maintenance,Credit,63000,USD,Head Office,Sales
+2024-10-31,October 2024,Q4,2024,Revenue,Services,Consulting,Credit,50000,USD,Head Office,Services
+2024-10-31,October 2024,Q4,2024,COGS,Product Costs,Software Licenses COGS,Debit,76000,USD,Head Office,Operations
+2024-10-31,October 2024,Q4,2024,COGS,Product Costs,Support COGS,Debit,32000,USD,Head Office,Operations
+2024-10-31,October 2024,Q4,2024,Operating Expense,Salaries,Engineering Salaries,Debit,80000,USD,Head Office,Engineering
+2024-10-31,October 2024,Q4,2024,Operating Expense,Salaries,Sales Salaries,Debit,48000,USD,Head Office,Sales
+2024-10-31,October 2024,Q4,2024,Operating Expense,Marketing,Digital Ads,Debit,24000,USD,Head Office,Marketing
+2024-10-31,October 2024,Q4,2024,Operating Expense,Office & Admin,Rent,Debit,12000,USD,Head Office,Admin
+2024-10-31,October 2024,Q4,2024,Operating Expense,Office & Admin,Utilities,Debit,4800,USD,Head Office,Admin
+2024-10-31,October 2024,Q4,2024,Other Income/Expense,Interest,Interest Income,Credit,4200,USD,Head Office,Finance
+2024-11-30,November 2024,Q4,2024,Revenue,Product Sales,Software Licenses,Credit,200000,USD,Head Office,Sales
+2024-11-30,November 2024,Q4,2024,Revenue,Product Sales,Support & Maintenance,Credit,65000,USD,Head Office,Sales
+2024-11-30,November 2024,Q4,2024,Revenue,Services,Consulting,Credit,52000,USD,Head Office,Services
+2024-11-30,November 2024,Q4,2024,COGS,Product Costs,Software Licenses COGS,Debit,80000,USD,Head Office,Operations
+2024-11-30,November 2024,Q4,2024,COGS,Product Costs,Support COGS,Debit,33000,USD,Head Office,Operations
+2024-11-30,November 2024,Q4,2024,Operating Expense,Salaries,Engineering Salaries,Debit,82000,USD,Head Office,Engineering
+2024-11-30,November 2024,Q4,2024,Operating Expense,Salaries,Sales Salaries,Debit,50000,USD,Head Office,Sales
+2024-11-30,November 2024,Q4,2024,Operating Expense,Marketing,Digital Ads,Debit,25000,USD,Head Office,Marketing
+2024-11-30,November 2024,Q4,2024,Operating Expense,Office & Admin,Rent,Debit,12000,USD,Head Office,Admin
+2024-11-30,November 2024,Q4,2024,Operating Expense,Office & Admin,Utilities,Debit,5000,USD,Head Office,Admin
+2024-11-30,November 2024,Q4,2024,Other Income/Expense,Interest,Interest Income,Credit,4400,USD,Head Office,Finance
+2024-12-31,December 2024,Q4,2024,Revenue,Product Sales,Software Licenses,Credit,210000,USD,Head Office,Sales
+2024-12-31,December 2024,Q4,2024,Revenue,Product Sales,Support & Maintenance,Credit,67000,USD,Head Office,Sales
+2024-12-31,December 2024,Q4,2024,Revenue,Services,Consulting,Credit,54000,USD,Head Office,Services
+2024-12-31,December 2024,Q4,2024,COGS,Product Costs,Software Licenses COGS,Debit,84000,USD,Head Office,Operations
+2024-12-31,December 2024,Q4,2024,COGS,Product Costs,Support COGS,Debit,34000,USD,Head Office,Operations
+2024-12-31,December 2024,Q4,2024,Operating Expense,Salaries,Engineering Salaries,Debit,84000,USD,Head Office,Engineering
+2024-12-31,December 2024,Q4,2024,Operating Expense,Salaries,Sales Salaries,Debit,52000,USD,Head Office,Sales
+2024-12-31,December 2024,Q4,2024,Operating Expense,Marketing,Digital Ads,Debit,26000,USD,Head Office,Marketing
+2024-12-31,December 2024,Q4,2024,Operating Expense,Office & Admin,Rent,Debit,12000,USD,Head Office,Admin
+2024-12-31,December 2024,Q4,2024,Operating Expense,Office & Admin,Utilities,Debit,5200,USD,Head Office,Admin
+2024-12-31,December 2024,Q4,2024,Other Income/Expense,Interest,Interest Income,Credit,4600,USD,Head Office,Finance
+2025-01-31,January 2025,Q1,2025,Revenue,Product Sales,Software Licenses,Credit,215000,USD,Head Office,Sales
+2025-01-31,January 2025,Q1,2025,Revenue,Product Sales,Support & Maintenance,Credit,69000,USD,Head Office,Sales
+2025-01-31,January 2025,Q1,2025,Revenue,Services,Consulting,Credit,56000,USD,Head Office,Services
+2025-01-31,January 2025,Q1,2025,COGS,Product Costs,Software Licenses COGS,Debit,86000,USD,Head Office,Operations
+2025-01-31,January 2025,Q1,2025,COGS,Product Costs,Support COGS,Debit,35000,USD,Head Office,Operations
+2025-01-31,January 2025,Q1,2025,Operating Expense,Salaries,Engineering Salaries,Debit,86000,USD,Head Office,Engineering
+2025-01-31,January 2025,Q1,2025,Operating Expense,Salaries,Sales Salaries,Debit,53000,USD,Head Office,Sales
+2025-01-31,January 2025,Q1,2025,Operating Expense,Marketing,Digital Ads,Debit,27000,USD,Head Office,Marketing
+2025-01-31,January 2025,Q1,2025,Operating Expense,Office & Admin,Rent,Debit,12000,USD,Head Office,Admin
+2025-01-31,January 2025,Q1,2025,Operating Expense,Office & Admin,Utilities,Debit,5400,USD,Head Office,Admin
+2025-01-31,January 2025,Q1,2025,Other Income/Expense,Interest,Interest Income,Credit,4800,USD,Head Office,Finance
+2025-02-28,February 2025,Q1,2025,Revenue,Product Sales,Software Licenses,Credit,220000,USD,Head Office,Sales
+2025-02-28,February 2025,Q1,2025,Revenue,Product Sales,Support & Maintenance,Credit,71000,USD,Head Office,Sales
+2025-02-28,February 2025,Q1,2025,Revenue,Services,Consulting,Credit,58000,USD,Head Office,Services
+2025-02-28,February 2025,Q1,2025,COGS,Product Costs,Software Licenses COGS,Debit,88000,USD,Head Office,Operations
+2025-02-28,February 2025,Q1,2025,COGS,Product Costs,Support COGS,Debit,36000,USD,Head Office,Operations
+2025-02-28,February 2025,Q1,2025,Operating Expense,Salaries,Engineering Salaries,Debit,88000,USD,Head Office,Engineering
+2025-02-28,February 2025,Q1,2025,Operating Expense,Salaries,Sales Salaries,Debit,54000,USD,Head Office,Sales
+2025-02-28,February 2025,Q1,2025,Operating Expense,Marketing,Digital Ads,Debit,28000,USD,Head Office,Marketing
+2025-02-28,February 2025,Q1,2025,Operating Expense,Office & Admin,Rent,Debit,12000,USD,Head Office,Admin
+2025-02-28,February 2025,Q1,2025,Operating Expense,Office & Admin,Utilities,Debit,5600,USD,Head Office,Admin
+2025-02-28,February 2025,Q1,2025,Other Income/Expense,Interest,Interest Income,Credit,5000,USD,Head Office,Finance
+2025-03-31,March 2025,Q1,2025,Revenue,Product Sales,Software Licenses,Credit,230000,USD,Head Office,Sales
+2025-03-31,March 2025,Q1,2025,Revenue,Product Sales,Support & Maintenance,Credit,73000,USD,Head Office,Sales
+2025-03-31,March 2025,Q1,2025,Revenue,Services,Consulting,Credit,60000,USD,Head Office,Services
+2025-03-31,March 2025,Q1,2025,COGS,Product Costs,Software Licenses COGS,Debit,92000,USD,Head Office,Operations
+2025-03-31,March 2025,Q1,2025,COGS,Product Costs,Support COGS,Debit,37000,USD,Head Office,Operations
+2025-03-31,March 2025,Q1,2025,Operating Expense,Salaries,Engineering Salaries,Debit,90000,USD,Head Office,Engineering
+2025-03-31,March 2025,Q1,2025,Operating Expense,Salaries,Sales Salaries,Debit,55000,USD,Head Office,Sales
+2025-03-31,March 2025,Q1,2025,Operating Expense,Marketing,Digital Ads,Debit,29000,USD,Head Office,Marketing
+2025-03-31,March 2025,Q1,2025,Operating Expense,Office & Admin,Rent,Debit,12000,USD,Head Office,Admin
+2025-03-31,March 2025,Q1,2025,Operating Expense,Office & Admin,Utilities,Debit,5800,USD,Head Office,Admin
+2025-03-31,March 2025,Q1,2025,Other Income/Expense,Interest,Interest Income,Credit,5200,USD,Head Office,Finance

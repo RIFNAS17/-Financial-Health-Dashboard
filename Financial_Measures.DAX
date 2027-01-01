@@ -1,0 +1,323 @@
+// =============================================================================
+// FINANCIAL HEALTH DASHBOARD - DAX MEASURES LIBRARY
+// Project: Financial Health Dashboard (Power BI)
+// Description: Complete set of DAX measures for Income Statement, Balance Sheet,
+// Cash Flow analysis, profitability trends, and forecasting.
+// =============================================================================
+
+// -----------------------------------------------------------------------------
+// 1. CORE REVENUE MEASURES
+// -----------------------------------------------------------------------------
+
+Total Revenue = 
+CALCULATE(
+    SUM('Income_Statement'[AmountUSD]),
+    'Income_Statement'[AccountCategory] = "Revenue",
+    'Income_Statement'[TransactionType] = "Credit"
+)
+
+Total COGS = 
+CALCULATE(
+    SUM('Income_Statement'[AmountUSD]),
+    'Income_Statement'[AccountCategory] = "COGS",
+    'Income_Statement'[TransactionType] = "Debit"
+)
+
+Total Operating Expenses = 
+CALCULATE(
+    SUM('Income_Statement'[AmountUSD]),
+    'Income_Statement'[AccountCategory] = "Operating Expense",
+    'Income_Statement'[TransactionType] = "Debit"
+)
+
+Total Other Income = 
+CALCULATE(
+    SUM('Income_Statement'[AmountUSD]),
+    'Income_Statement'[AccountCategory] = "Other Income/Expense",
+    'Income_Statement'[TransactionType] = "Credit"
+)
+
+Total Other Expense = 
+CALCULATE(
+    SUM('Income_Statement'[AmountUSD]),
+    'Income_Statement'[AccountCategory] = "Other Income/Expense",
+    'Income_Statement'[TransactionType] = "Debit"
+)
+
+// -----------------------------------------------------------------------------
+// 2. PROFITABILITY MEASURES
+// -----------------------------------------------------------------------------
+
+Gross Profit = 
+[Total Revenue] - [Total COGS]
+
+Gross Profit Margin % = 
+DIVIDE([Gross Profit], [Total Revenue], 0)
+
+Operating Income (EBIT) = 
+[Gross Profit] - [Total Operating Expenses] + [Total Other Income] - [Total Other Expense]
+
+Operating Margin % = 
+DIVIDE([Operating Income (EBIT)], [Total Revenue], 0)
+
+Net Income = 
+[Operating Income (EBIT)]
+
+Net Profit Margin % = 
+DIVIDE([Net Income], [Total Revenue], 0)
+
+// Revenue by Category (for breakdown visuals)
+Revenue by Product Sales = 
+CALCULATE(
+    [Total Revenue],
+    'Income_Statement'[AccountSubCategory] = "Product Sales"
+)
+
+Revenue by Services = 
+CALCULATE(
+    [Total Revenue],
+    'Income_Statement'[AccountSubCategory] = "Services"
+)
+
+// -----------------------------------------------------------------------------
+// 3. BALANCE SHEET MEASURES
+// -----------------------------------------------------------------------------
+
+Total Current Assets = 
+CALCULATE(
+    SUM('Balance_Sheet'[BalanceUSD]),
+    'Balance_Sheet'[AccountCategory] = "Asset",
+    'Balance_Sheet'[AccountSubCategory] = "Current Assets",
+    'Balance_Sheet'[AccountType] = "Debit"
+)
+
+Total Non-Current Assets = 
+CALCULATE(
+    SUM('Balance_Sheet'[BalanceUSD]),
+    'Balance_Sheet'[AccountCategory] = "Asset",
+    'Balance_Sheet'[AccountSubCategory] = "Non-Current Assets",
+    'Balance_Sheet'[AccountType] = "Debit"
+)
+
+Accumulated Depreciation = 
+CALCULATE(
+    SUM('Balance_Sheet'[BalanceUSD]),
+    'Balance_Sheet'[AccountName] = "Accumulated Depreciation",
+    'Balance_Sheet'[AccountType] = "Credit"
+)
+
+Total Assets = 
+[Total Current Assets] + [Total Non-Current Assets] - [Accumulated Depreciation]
+
+Total Current Liabilities = 
+CALCULATE(
+    SUM('Balance_Sheet'[BalanceUSD]),
+    'Balance_Sheet'[AccountCategory] = "Liability",
+    'Balance_Sheet'[AccountSubCategory] = "Current Liabilities",
+    'Balance_Sheet'[AccountType] = "Credit"
+)
+
+Total Non-Current Liabilities = 
+CALCULATE(
+    SUM('Balance_Sheet'[BalanceUSD]),
+    'Balance_Sheet'[AccountCategory] = "Liability",
+    'Balance_Sheet'[AccountSubCategory] = "Non-Current Liabilities",
+    'Balance_Sheet'[AccountType] = "Credit"
+)
+
+Total Liabilities = 
+[Total Current Liabilities] + [Total Non-Current Liabilities]
+
+Total Equity = 
+CALCULATE(
+    SUM('Balance_Sheet'[BalanceUSD]),
+    'Balance_Sheet'[AccountCategory] = "Equity",
+    'Balance_Sheet'[AccountType] = "Credit"
+)
+
+// Balance Check: Assets should equal Liabilities + Equity
+Balance Sheet Check = 
+[Total Assets] - ([Total Liabilities] + [Total Equity])
+
+// -----------------------------------------------------------------------------
+// 4. LIQUIDITY & SOLVENCY RATIOS
+// -----------------------------------------------------------------------------
+
+Current Ratio = 
+DIVIDE([Total Current Assets], [Total Current Liabilities], 0)
+
+Quick Ratio = 
+DIVIDE(
+    [Total Current Assets] - 
+    CALCULATE(
+        SUM('Balance_Sheet'[BalanceUSD]),
+        'Balance_Sheet'[AccountName] = "Inventory",
+        'Balance_Sheet'[AccountType] = "Debit"
+    ),
+    [Total Current Liabilities],
+    0
+)
+
+Working Capital = 
+[Total Current Assets] - [Total Current Liabilities]
+
+Debt to Equity Ratio = 
+DIVIDE([Total Liabilities], [Total Equity], 0)
+
+Debt to Assets Ratio = 
+DIVIDE([Total Liabilities], [Total Assets], 0)
+
+// -----------------------------------------------------------------------------
+// 5. CASH FLOW MEASURES
+// -----------------------------------------------------------------------------
+
+Operating Cash Inflow = 
+CALCULATE(
+    SUM('Cash_Flow'[AmountUSD]),
+    'Cash_Flow'[Category] = "Operating",
+    'Cash_Flow'[CashFlowType] = "Inflow"
+)
+
+Operating Cash Outflow = 
+CALCULATE(
+    SUM('Cash_Flow'[AmountUSD]),
+    'Cash_Flow'[Category] = "Operating",
+    'Cash_Flow'[CashFlowType] = "Outflow"
+)
+
+Net Operating Cash Flow = 
+[Operating Cash Inflow] + [Operating Cash Outflow]
+
+Investing Cash Flow = 
+CALCULATE(
+    SUM('Cash_Flow'[AmountUSD]),
+    'Cash_Flow'[Category] = "Investing"
+)
+
+Financing Cash Flow = 
+CALCULATE(
+    SUM('Cash_Flow'[AmountUSD]),
+    'Cash_Flow'[Category] = "Financing"
+)
+
+Net Cash Flow = 
+[Net Operating Cash Flow] + [Investing Cash Flow] + [Financing Cash Flow]
+
+Free Cash Flow = 
+[Net Operating Cash Flow] + [Investing Cash Flow]
+
+Cash at End of Period (Running) = 
+CALCULATE(
+    [Net Cash Flow],
+    FILTER(
+        ALLSELECTED('Calendar'),
+        'Calendar'[Date] <= MAX('Calendar'[Date])
+    )
+)
+
+// -----------------------------------------------------------------------------
+// 6. BUDGET & FORECAST MEASURES
+// -----------------------------------------------------------------------------
+
+Total Budget = 
+CALCULATE(
+    SUM('Budget_Forecast'[BudgetAmountUSD]),
+    'Budget_Forecast'[Scenario] = "Budget"
+)
+
+Total Forecast = 
+CALCULATE(
+    SUM('Budget_Forecast'[BudgetAmountUSD]),
+    'Budget_Forecast'[Scenario] = "Forecast"
+)
+
+Budget Variance (Revenue) = 
+[Total Revenue] - [Total Budget]
+
+Budget Variance % (Revenue) = 
+DIVIDE([Budget Variance (Revenue)], [Total Budget], 0)
+
+Budget Variance (Expense) = 
+[Total Operating Expenses] - CALCULATE(
+    [Total Budget],
+    'Budget_Forecast'[AccountCategory] = "Operating Expense"
+)
+
+// Revenue Forecast (using linear trend - simple approach)
+Revenue Forecast Next Month = 
+VAR LastDate = MAX('Income_Statement'[Date])
+VAR PriorRevenue = CALCULATE([Total Revenue], 'Income_Statement'[Date] = EDATE(LastDate, -1))
+VAR TwoMonthsAgo = CALCULATE([Total Revenue], 'Income_Statement'[Date] = EDATE(LastDate, -2))
+RETURN
+PriorRevenue + (PriorRevenue - TwoMonthsAgo)
+
+// -----------------------------------------------------------------------------
+// 7. TIME INTELLIGENCE & TREND MEASURES
+// -----------------------------------------------------------------------------
+
+Revenue Previous Month = 
+CALCULATE([Total Revenue], PREVIOUSMONTH('Calendar'[Date]))
+
+Revenue MoM % = 
+DIVIDE([Total Revenue] - [Revenue Previous Month], [Revenue Previous Month], 0)
+
+Revenue Previous Year = 
+CALCULATE([Total Revenue], SAMEPERIODLASTYEAR('Calendar'[Date]))
+
+Revenue YoY % = 
+DIVIDE([Total Revenue] - [Revenue Previous Year], [Revenue Previous Year], 0)
+
+Net Income Previous Month = 
+CALCULATE([Net Income], PREVIOUSMONTH('Calendar'[Date]))
+
+Net Income MoM % = 
+DIVIDE([Net Income] - [Net Income Previous Month], [Net Income Previous Month], 0)
+
+// 3-Month Moving Average Revenue
+Revenue 3M Moving Avg = 
+CALCULATE(
+    [Total Revenue],
+    DATESINPERIOD('Calendar'[Date], MAX('Calendar'[Date]), -3, MONTH)
+)
+
+// 6-Month Moving Average Revenue
+Revenue 6M Moving Avg = 
+CALCULATE(
+    [Total Revenue],
+    DATESINPERIOD('Calendar'[Date], MAX('Calendar'[Date]), -6, MONTH)
+)
+
+// -----------------------------------------------------------------------------
+// 8. KPI & HEALTH SCORE MEASURES
+// -----------------------------------------------------------------------------
+
+Financial Health Score = 
+VAR ProfitScore = IF([Net Profit Margin %] >= 0.15, 25, IF([Net Profit Margin %] >= 0.05, 15, 5))
+VAR LiquidityScore = IF([Current Ratio] >= 2, 25, IF([Current Ratio] >= 1.5, 15, 5))
+VAR SolvencyScore = IF([Debt to Equity Ratio] <= 0.5, 25, IF([Debt to Equity Ratio] <= 1, 15, 5))
+VAR CashFlowScore = IF([Net Cash Flow] >= 0, 25, IF([Net Operating Cash Flow] >= 0, 15, 5))
+RETURN
+ProfitScore + LiquidityScore + SolvencyScore + CashFlowScore
+
+Profitability Status = 
+IF([Net Profit Margin %] >= 0.15, "Healthy", IF([Net Profit Margin %] >= 0.05, "Watch", "At Risk"))
+
+Liquidity Status = 
+IF([Current Ratio] >= 2, "Strong", IF([Current Ratio] >= 1.5, "Adequate", "Weak"))
+
+// -----------------------------------------------------------------------------
+// 9. DRILLTHROUGH & DETAIL MEASURES
+// -----------------------------------------------------------------------------
+
+Selected Month Revenue = 
+CALCULATE([Total Revenue], ALLSELECTED('Calendar'))
+
+Selected Month Net Income = 
+CALCULATE([Net Income], ALLSELECTED('Calendar'))
+
+Transaction Count = 
+COUNTROWS('Income_Statement')
+
+// =============================================================================
+// END OF DAX MEASURES LIBRARY
+// =============================================================================

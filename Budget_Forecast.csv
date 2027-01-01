@@ -1,0 +1,151 @@
+Date,Month,Quarter,Year,AccountCategory,AccountName,BudgetAmountUSD,Scenario,Entity
+2024-01-31,January 2024,Q1,2024,Revenue,Software Licenses,120000,Budget,Head Office
+2024-01-31,January 2024,Q1,2024,Revenue,Support & Maintenance,43000,Budget,Head Office
+2024-01-31,January 2024,Q1,2024,Revenue,Consulting,28000,Budget,Head Office
+2024-01-31,January 2024,Q1,2024,COGS,Software Licenses COGS,48000,Budget,Head Office
+2024-01-31,January 2024,Q1,2024,COGS,Support COGS,19000,Budget,Head Office
+2024-01-31,January 2024,Q1,2024,Operating Expense,Engineering Salaries,58000,Budget,Head Office
+2024-01-31,January 2024,Q1,2024,Operating Expense,Sales Salaries,33000,Budget,Head Office
+2024-01-31,January 2024,Q1,2024,Operating Expense,Digital Ads,14000,Budget,Head Office
+2024-01-31,January 2024,Q1,2024,Operating Expense,Rent,12000,Budget,Head Office
+2024-01-31,January 2024,Q1,2024,Operating Expense,Utilities,2800,Budget,Head Office
+2024-02-29,February 2024,Q1,2024,Revenue,Software Licenses,125000,Budget,Head Office
+2024-02-29,February 2024,Q1,2024,Revenue,Support & Maintenance,45000,Budget,Head Office
+2024-02-29,February 2024,Q1,2024,Revenue,Consulting,30000,Budget,Head Office
+2024-02-29,February 2024,Q1,2024,COGS,Software Licenses COGS,50000,Budget,Head Office
+2024-02-29,February 2024,Q1,2024,COGS,Support COGS,20000,Budget,Head Office
+2024-02-29,February 2024,Q1,2024,Operating Expense,Engineering Salaries,60000,Budget,Head Office
+2024-02-29,February 2024,Q1,2024,Operating Expense,Sales Salaries,34000,Budget,Head Office
+2024-02-29,February 2024,Q1,2024,Operating Expense,Digital Ads,15000,Budget,Head Office
+2024-02-29,February 2024,Q1,2024,Operating Expense,Rent,12000,Budget,Head Office
+2024-02-29,February 2024,Q1,2024,Operating Expense,Utilities,3000,Budget,Head Office
+2024-03-31,March 2024,Q1,2024,Revenue,Software Licenses,130000,Budget,Head Office
+2024-03-31,March 2024,Q1,2024,Revenue,Support & Maintenance,47000,Budget,Head Office
+2024-03-31,March 2024,Q1,2024,Revenue,Consulting,32000,Budget,Head Office
+2024-03-31,March 2024,Q1,2024,COGS,Software Licenses COGS,52000,Budget,Head Office
+2024-03-31,March 2024,Q1,2024,COGS,Support COGS,21000,Budget,Head Office
+2024-03-31,March 2024,Q1,2024,Operating Expense,Engineering Salaries,62000,Budget,Head Office
+2024-03-31,March 2024,Q1,2024,Operating Expense,Sales Salaries,36000,Budget,Head Office
+2024-03-31,March 2024,Q1,2024,Operating Expense,Digital Ads,16000,Budget,Head Office
+2024-03-31,March 2024,Q1,2024,Operating Expense,Rent,12000,Budget,Head Office
+2024-03-31,March 2024,Q1,2024,Operating Expense,Utilities,3200,Budget,Head Office
+2024-04-30,April 2024,Q2,2024,Revenue,Software Licenses,140000,Budget,Head Office
+2024-04-30,April 2024,Q2,2024,Revenue,Support & Maintenance,49000,Budget,Head Office
+2024-04-30,April 2024,Q2,2024,Revenue,Consulting,35000,Budget,Head Office
+2024-04-30,April 2024,Q2,2024,COGS,Software Licenses COGS,56000,Budget,Head Office
+2024-04-30,April 2024,Q2,2024,COGS,Support COGS,23000,Budget,Head Office
+2024-04-30,April 2024,Q2,2024,Operating Expense,Engineering Salaries,65000,Budget,Head Office
+2024-04-30,April 2024,Q2,2024,Operating Expense,Sales Salaries,38000,Budget,Head Office
+2024-04-30,April 2024,Q2,2024,Operating Expense,Digital Ads,17000,Budget,Head Office
+2024-04-30,April 2024,Q2,2024,Operating Expense,Rent,12000,Budget,Head Office
+2024-04-30,April 2024,Q2,2024,Operating Expense,Utilities,3400,Budget,Head Office
+2024-05-31,May 2024,Q2,2024,Revenue,Software Licenses,145000,Budget,Head Office
+2024-05-31,May 2024,Q2,2024,Revenue,Support & Maintenance,51000,Budget,Head Office
+2024-05-31,May 2024,Q2,2024,Revenue,Consulting,37000,Budget,Head Office
+2024-05-31,May 2024,Q2,2024,COGS,Software Licenses COGS,58000,Budget,Head Office
+2024-05-31,May 2024,Q2,2024,COGS,Support COGS,24000,Budget,Head Office
+2024-05-31,May 2024,Q2,2024,Operating Expense,Engineering Salaries,66000,Budget,Head Office
+2024-05-31,May 2024,Q2,2024,Operating Expense,Sales Salaries,39000,Budget,Head Office
+2024-05-31,May 2024,Q2,2024,Operating Expense,Digital Ads,17500,Budget,Head Office
+2024-05-31,May 2024,Q2,2024,Operating Expense,Rent,12000,Budget,Head Office
+2024-05-31,May 2024,Q2,2024,Operating Expense,Utilities,3500,Budget,Head Office
+2024-06-30,June 2024,Q2,2024,Revenue,Software Licenses,155000,Budget,Head Office
+2024-06-30,June 2024,Q2,2024,Revenue,Support & Maintenance,53000,Budget,Head Office
+2024-06-30,June 2024,Q2,2024,Revenue,Consulting,40000,Budget,Head Office
+2024-06-30,June 2024,Q2,2024,COGS,Software Licenses COGS,62000,Budget,Head Office
+2024-06-30,June 2024,Q2,2024,COGS,Support COGS,26000,Budget,Head Office
+2024-06-30,June 2024,Q2,2024,Operating Expense,Engineering Salaries,69000,Budget,Head Office
+2024-06-30,June 2024,Q2,2024,Operating Expense,Sales Salaries,41000,Budget,Head Office
+2024-06-30,June 2024,Q2,2024,Operating Expense,Digital Ads,19000,Budget,Head Office
+2024-06-30,June 2024,Q2,2024,Operating Expense,Rent,12000,Budget,Head Office
+2024-06-30,June 2024,Q2,2024,Operating Expense,Utilities,3800,Budget,Head Office
+2024-07-31,July 2024,Q3,2024,Revenue,Software Licenses,165000,Budget,Head Office
+2024-07-31,July 2024,Q3,2024,Revenue,Support & Maintenance,55000,Budget,Head Office
+2024-07-31,July 2024,Q3,2024,Revenue,Consulting,42000,Budget,Head Office
+2024-07-31,July 2024,Q3,2024,COGS,Software Licenses COGS,66000,Budget,Head Office
+2024-07-31,July 2024,Q3,2024,COGS,Support COGS,27000,Budget,Head Office
+2024-07-31,July 2024,Q3,2024,Operating Expense,Engineering Salaries,72000,Budget,Head Office
+2024-07-31,July 2024,Q3,2024,Operating Expense,Sales Salaries,43000,Budget,Head Office
+2024-07-31,July 2024,Q3,2024,Operating Expense,Digital Ads,20000,Budget,Head Office
+2024-07-31,July 2024,Q3,2024,Operating Expense,Rent,12000,Budget,Head Office
+2024-07-31,July 2024,Q3,2024,Operating Expense,Utilities,4000,Budget,Head Office
+2024-08-31,August 2024,Q3,2024,Revenue,Software Licenses,170000,Budget,Head Office
+2024-08-31,August 2024,Q3,2024,Revenue,Support & Maintenance,57000,Budget,Head Office
+2024-08-31,August 2024,Q3,2024,Revenue,Consulting,44000,Budget,Head Office
+2024-08-31,August 2024,Q3,2024,COGS,Software Licenses COGS,68000,Budget,Head Office
+2024-08-31,August 2024,Q3,2024,COGS,Support COGS,28000,Budget,Head Office
+2024-08-31,August 2024,Q3,2024,Operating Expense,Engineering Salaries,74000,Budget,Head Office
+2024-08-31,August 2024,Q3,2024,Operating Expense,Sales Salaries,44000,Budget,Head Office
+2024-08-31,August 2024,Q3,2024,Operating Expense,Digital Ads,21000,Budget,Head Office
+2024-08-31,August 2024,Q3,2024,Operating Expense,Rent,12000,Budget,Head Office
+2024-08-31,August 2024,Q3,2024,Operating Expense,Utilities,4200,Budget,Head Office
+2024-09-30,September 2024,Q3,2024,Revenue,Software Licenses,180000,Budget,Head Office
+2024-09-30,September 2024,Q3,2024,Revenue,Support & Maintenance,59000,Budget,Head Office
+2024-09-30,September 2024,Q3,2024,Revenue,Consulting,46000,Budget,Head Office
+2024-09-30,September 2024,Q3,2024,COGS,Software Licenses COGS,72000,Budget,Head Office
+2024-09-30,September 2024,Q3,2024,COGS,Support COGS,30000,Budget,Head Office
+2024-09-30,September 2024,Q3,2024,Operating Expense,Engineering Salaries,76000,Budget,Head Office
+2024-09-30,September 2024,Q3,2024,Operating Expense,Sales Salaries,46000,Budget,Head Office
+2024-09-30,September 2024,Q3,2024,Operating Expense,Digital Ads,22000,Budget,Head Office
+2024-09-30,September 2024,Q3,2024,Operating Expense,Rent,12000,Budget,Head Office
+2024-09-30,September 2024,Q3,2024,Operating Expense,Utilities,4400,Budget,Head Office
+2024-10-31,October 2024,Q4,2024,Revenue,Software Licenses,185000,Budget,Head Office
+2024-10-31,October 2024,Q4,2024,Revenue,Support & Maintenance,61000,Budget,Head Office
+2024-10-31,October 2024,Q4,2024,Revenue,Consulting,48000,Budget,Head Office
+2024-10-31,October 2024,Q4,2024,COGS,Software Licenses COGS,74000,Budget,Head Office
+2024-10-31,October 2024,Q4,2024,COGS,Support COGS,31000,Budget,Head Office
+2024-10-31,October 2024,Q4,2024,Operating Expense,Engineering Salaries,78000,Budget,Head Office
+2024-10-31,October 2024,Q4,2024,Operating Expense,Sales Salaries,47000,Budget,Head Office
+2024-10-31,October 2024,Q4,2024,Operating Expense,Digital Ads,23000,Budget,Head Office
+2024-10-31,October 2024,Q4,2024,Operating Expense,Rent,12000,Budget,Head Office
+2024-10-31,October 2024,Q4,2024,Operating Expense,Utilities,4600,Budget,Head Office
+2024-11-30,November 2024,Q4,2024,Revenue,Software Licenses,195000,Budget,Head Office
+2024-11-30,November 2024,Q4,2024,Revenue,Support & Maintenance,63000,Budget,Head Office
+2024-11-30,November 2024,Q4,2024,Revenue,Consulting,50000,Budget,Head Office
+2024-11-30,November 2024,Q4,2024,COGS,Software Licenses COGS,78000,Budget,Head Office
+2024-11-30,November 2024,Q4,2024,COGS,Support COGS,32000,Budget,Head Office
+2024-11-30,November 2024,Q4,2024,Operating Expense,Engineering Salaries,80000,Budget,Head Office
+2024-11-30,November 2024,Q4,2024,Operating Expense,Sales Salaries,48000,Budget,Head Office
+2024-11-30,November 2024,Q4,2024,Operating Expense,Digital Ads,24000,Budget,Head Office
+2024-11-30,November 2024,Q4,2024,Operating Expense,Rent,12000,Budget,Head Office
+2024-11-30,November 2024,Q4,2024,Operating Expense,Utilities,4800,Budget,Head Office
+2024-12-31,December 2024,Q4,2024,Revenue,Software Licenses,200000,Budget,Head Office
+2024-12-31,December 2024,Q4,2024,Revenue,Support & Maintenance,65000,Budget,Head Office
+2024-12-31,December 2024,Q4,2024,Revenue,Consulting,52000,Budget,Head Office
+2024-12-31,December 2024,Q4,2024,COGS,Software Licenses COGS,80000,Budget,Head Office
+2024-12-31,December 2024,Q4,2024,COGS,Support COGS,33000,Budget,Head Office
+2024-12-31,December 2024,Q4,2024,Operating Expense,Engineering Salaries,82000,Budget,Head Office
+2024-12-31,December 2024,Q4,2024,Operating Expense,Sales Salaries,50000,Budget,Head Office
+2024-12-31,December 2024,Q4,2024,Operating Expense,Digital Ads,25000,Budget,Head Office
+2024-12-31,December 2024,Q4,2024,Operating Expense,Rent,12000,Budget,Head Office
+2024-12-31,December 2024,Q4,2024,Operating Expense,Utilities,5000,Budget,Head Office
+2025-01-31,January 2025,Q1,2025,Revenue,Software Licenses,210000,Forecast,Head Office
+2025-01-31,January 2025,Q1,2025,Revenue,Support & Maintenance,68000,Forecast,Head Office
+2025-01-31,January 2025,Q1,2025,Revenue,Consulting,55000,Forecast,Head Office
+2025-01-31,January 2025,Q1,2025,COGS,Software Licenses COGS,84000,Forecast,Head Office
+2025-01-31,January 2025,Q1,2025,COGS,Support COGS,34000,Forecast,Head Office
+2025-01-31,January 2025,Q1,2025,Operating Expense,Engineering Salaries,84000,Forecast,Head Office
+2025-01-31,January 2025,Q1,2025,Operating Expense,Sales Salaries,52000,Forecast,Head Office
+2025-01-31,January 2025,Q1,2025,Operating Expense,Digital Ads,26000,Forecast,Head Office
+2025-01-31,January 2025,Q1,2025,Operating Expense,Rent,12000,Forecast,Head Office
+2025-01-31,January 2025,Q1,2025,Operating Expense,Utilities,5300,Forecast,Head Office
+2025-02-28,February 2025,Q1,2025,Revenue,Software Licenses,215000,Forecast,Head Office
+2025-02-28,February 2025,Q1,2025,Revenue,Support & Maintenance,70000,Forecast,Head Office
+2025-02-28,February 2025,Q1,2025,Revenue,Consulting,57000,Forecast,Head Office
+2025-02-28,February 2025,Q1,2025,COGS,Software Licenses COGS,86000,Forecast,Head Office
+2025-02-28,February 2025,Q1,2025,COGS,Support COGS,35000,Forecast,Head Office
+2025-02-28,February 2025,Q1,2025,Operating Expense,Engineering Salaries,86000,Forecast,Head Office
+2025-02-28,February 2025,Q1,2025,Operating Expense,Sales Salaries,53000,Forecast,Head Office
+2025-02-28,February 2025,Q1,2025,Operating Expense,Digital Ads,27000,Forecast,Head Office
+2025-02-28,February 2025,Q1,2025,Operating Expense,Rent,12000,Forecast,Head Office
+2025-02-28,February 2025,Q1,2025,Operating Expense,Utilities,5500,Forecast,Head Office
+2025-03-31,March 2025,Q1,2025,Revenue,Software Licenses,225000,Forecast,Head Office
+2025-03-31,March 2025,Q1,2025,Revenue,Support & Maintenance,72000,Forecast,Head Office
+2025-03-31,March 2025,Q1,2025,Revenue,Consulting,59000,Forecast,Head Office
+2025-03-31,March 2025,Q1,2025,COGS,Software Licenses COGS,90000,Forecast,Head Office
+2025-03-31,March 2025,Q1,2025,COGS,Support COGS,36000,Forecast,Head Office
+2025-03-31,March 2025,Q1,2025,Operating Expense,Engineering Salaries,88000,Forecast,Head Office
+2025-03-31,March 2025,Q1,2025,Operating Expense,Sales Salaries,54000,Forecast,Head Office
+2025-03-31,March 2025,Q1,2025,Operating Expense,Digital Ads,28000,Forecast,Head Office
+2025-03-31,March 2025,Q1,2025,Operating Expense,Rent,12000,Forecast,Head Office
+2025-03-31,March 2025,Q1,2025,Operating Expense,Utilities,5700,Forecast,Head Office
